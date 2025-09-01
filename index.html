@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encrypted Security Report System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --light-blue: #d1ecf1;
+            --medium-blue: #bee5eb;
+            --dark-blue: #0dcaf0;
+            --light-purple: #e2d9f3;
+            --medium-purple: #c4b5fd;
+            --dark-purple: #6f42c1;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .navbar {
+            background: linear-gradient(to right, var(--light-blue), var(--light-purple));
+        }
+        
+        .btn-primary {
+            background-color: var(--dark-blue);
+            border-color: var(--dark-blue);
+        }
+        
+        .btn-primary:hover {
+            background-color: #0baccc;
+            border-color: #0aa0bd;
+        }
+        
+        .btn-secondary {
+            background-color: var(--dark-purple);
+            border-color: var(--dark-purple);
+        }
+        
+        .btn-secondary:hover {
+            background-color: #5a32a3;
+            border-color: #4f2b91;
+        }
+        
+        .card {
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .bg-light-blue {
+            background-color: var(--light-blue);
+        }
+        
+        .bg-light-purple {
+            background-color: var(--light-purple);
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.7)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23d1ecf1"/><path d="M0 0L100 100" stroke="%23bee5eb" stroke-width="2"/><path d="M100 0L0 100" stroke="%23bee5eb" stroke-width="2"/></svg>');
+            background-size: cover;
+            padding: 100px 0;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--dark-blue);
+            margin-bottom: 15px;
+        }
+        
+        .encryption-icon {
+            font-size: 2.5rem;
+            color: var(--dark-purple);
+            margin-bottom: 15px;
+        }
+        
+        .stats-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--dark-blue);
+        }
+        
+        .code-block {
+            background-color: #2d2d2d;
+            color: #f8f9fa;
+            border-radius: 5px;
+            padding: 15px;
+            font-family: 'Courier New', monospace;
+        }
+        
+        footer {
+            background: linear-gradient(to right, var(--light-blue), var(--light-purple));
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        
+        .algorithm-card {
+            border-left: 4px solid var(--dark-purple);
+        }
+        
+        .django-card {
+            border-left: 4px solid var(--dark-blue);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-lock"></i> SecureReport
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#implementation">Implementation</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#algorithms">Algorithms</a>
+                    </li>
+                </ul>
+                <div class="d-flex">
+                    <a href="#" class="btn btn-outline-primary me-2">Demo Login</a>
+                    <a href="#" class="btn btn-secondary">Source Code</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="container">
+        <div class="hero-section text-center">
+            <h1 class="display-4 fw-bold">Encrypted Security Report System</h1>
+            <p class="lead">Secure end-to-end encryption for sensitive security reports using Python and Django</p>
+            <p class="text-muted">Developed by Khalifa UK Federal University Dutse Cyber Security Student</p>
+            <a href="#" class="btn btn-primary btn-lg mt-3 me-2">Send Encrypted Report</a>
+            <a href="#" class="btn btn-secondary btn-lg mt-3">Login</a>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <section id="features" class="container my-5">
+        <h2 class="text-center mb-5">System Features</h2>
+        <div class="row text-center">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 p-4">
+                    <i class="fas fa-lock feature-icon"></i>
+                    <h3>AES-256 Encryption</h3>
+                    <p>Military-grade encryption for all security reports using Advanced Encryption Standard with 256-bit keys.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 p-4">
+                    <i class="fas fa-key encryption-icon"></i>
+                    <h3>Secure Key Management</h3>
+                    <p>Robust key generation, storage, and exchange protocols to ensure maximum security.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 p-4">
+                    <i class="fas fa-shield-alt feature-icon"></i>
+                    <h3>Django Security</h3>
+                    <p>Built on Django's secure framework with CSRF protection, SQL injection prevention, and XSS safeguards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Implementation Section -->
+    <section id="implementation" class="container my-5">
+        <h2 class="text-center mb-5">Implementation Details</h2>
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="card h-100 p-4 django-card">
+                    <h3 class="text-primary"><i class="fab fa-python"></i> Python & Django Backend</h3>
+                    <p>The system utilizes Django's model-view-template architecture for robust web application development:</p>
+                    <ul>
+                        <li>Django Models for encrypted data storage</li>
+                        <li>Custom encryption middleware</li>
+                        <li>RESTful API for encrypted communications</li>
+                        <li>Secure user authentication system</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="card h-100 p-4 algorithm-card">
+                    <h3 class="text-purple"><i class="fas fa-lock"></i> Encryption Engine</h3>
+                    <p>The encryption module provides:</p>
+                    <ul>
+                        <li>AES-256-CBC encryption algorithm</li>
+                        <li>PBKDF2 key derivation with 100,000 iterations</li>
+                        <li>Secure random initialization vectors</li>
+                        <li>HMAC authentication for encrypted data</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="mt-5">
+            <h3 class="mb-3">Code Example: Encryption Module</h3>
+            <div class="code-block">
+                <pre><code class="text-white">
+import hashlib
+from Crypto.Cipher import AES
+from Crypto.Random import get_random_bytes
+from Crypto.Protocol.KDF import PBKDF2
+
+class EncryptionEngine:
+    def __init__(self, password):
+        self.salt = get_random_bytes(16)
+        self.key = PBKDF2(password, self.salt, 32, count=100000)
+        
+    def encrypt(self, data):
+        iv = get_random_bytes(16)
+        cipher = AES.new(self.key, AES.MODE_CBC, iv)
+        padded_data = self._pad(data)
+        encrypted = cipher.encrypt(padded_data)
+        return iv + self.salt + encrypted
+        
+    def decrypt(self, encrypted_data):
+        iv = encrypted_data[:16]
+        salt = encrypted_data[16:32]
+        ciphertext = encrypted_data[32:]
+        key = PBKDF2(password, salt, 32, count=100000)
+        cipher = AES.new(key, AES.MODE_CBC, iv)
+        decrypted = cipher.decrypt(ciphertext)
+        return self._unpad(decrypted)
+                
+    def _pad(self, s):
+        return s + (AES.block_size - len(s) % AES.block_size) * \
+               chr(AES.block_size - len(s) % AES.block_size).encode()
+               
+    def _unpad(self, s):
+        return s[:-ord(s[len(s)-1:])]
+                </code></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- Algorithms Section -->
+    <section id="algorithms" class="container my-5">
+        <h2 class="text-center mb-5">Encryption Algorithms</h2>
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h4 class="card-title">AES-256 Encryption</h4>
+                        <p class="card-text">Advanced Encryption Standard with 256-bit key length is used for securing all report data.</p>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">Key size: 256 bits</li>
+                            <li class="list-group-item">Block size: 128 bits</li>
+                            <li class="list-group-item">Mode: CBC (Cipher Block Chaining)</li>
+                            <li class="list-group-item">NIST certified and widely adopted</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h4 class="card-title">PBKDF2 Key Derivation</h4>
+                        <p class="card-text">Password-Based Key Derivation Function 2 is used to generate encryption keys from passwords.</p>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">Uses SHA-256 hashing algorithm</li>
+                            <li class="list-group-item">100,000 iteration rounds</li>
+                            <li class="list-group-item">16-byte random salt</li>
+                            <li class="list-group-item">Protects against brute-force attacks</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="container my-5">
+        <h2 class="text-center mb-4">System Demonstration</h2>
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="card p-4 mb-4">
+                    <h4>Encrypt a Security Report</h4>
+                    <div class="mb-3">
+                        <label for="reportContent" class="form-label">Report Content</label>
+                        <textarea class="form-control" id="reportContent" rows="4" placeholder="Enter sensitive security information"></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label for="encryptionKey" class="form-label">Encryption Key</label>
+                        <input type="password" class="form-control" id="encryptionKey" placeholder="Enter encryption key">
+                    </div>
+                    <button class="btn btn-primary" onclick="encryptDemo()">Encrypt Report</button>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="card p-4">
+                    <h4>Encryption Output</h4>
+                    <div class="mb-3">
+                        <label for="encryptedOutput" class="form-label">Encrypted Data (Base64)</label>
+                        <textarea class="form-control" id="encryptedOutput" rows="4" readonly></textarea>
+                    </div>
+                    <button class="btn btn-secondary" onclick="decryptDemo()">Decrypt Report</button>
+                    <div class="mt-3">
+                        <label for="decryptedOutput" class="form-label">Decrypted Content</label>
+                        <textarea class="form-control" id="decryptedOutput" rows="4" readonly></textarea>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5>SecureReport System</h5>
+                    <p>End-to-end encryption for security reporting</p>
+                    <p>Developed by UK</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Technologies Used</h5>
+                    <ul class="list-unstyled">
+                        <li>Python 3.x</li>
+                        <li>Django Framework</li>
+                        <li>PyCryptodome</li>
+                        <li>Bootstrap 5</li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Connect</h5>
+                    <a href="#" class="text-dark me-2"><i class="fab fa-github fa-2x"></i></a>
+                    <a href="#" class="text-dark me-2"><i class="fab fa-linkedin fa-2x"></i></a>
+                    <a href="#" class="text-dark me-2"><i class="fab fa-twitter fa-2x"></i></a>
+                </div>
+            </div>
+            <hr>
+            <p>&copy; 2025 SecureReport. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Simple demonstration functions (not production-grade encryption)
+        function encryptDemo() {
+            const content = document.getElementById('reportContent').value;
+            const key = document.getElementById('encryptionKey').value;
+            
+            if (!content || !key) {
+                alert('Please enter both content and encryption key');
+                return;
+            }
+            
+            // Simple XOR "encryption" for demonstration purposes only
+            let encrypted = '';
+            for (let i = 0; i < content.length; i++) {
+                const keyChar = key.charCodeAt(i % key.length);
+                encrypted += String.fromCharCode(content.charCodeAt(i) ^ keyChar);
+            }
+            
+            // Convert to base64 for display
+            const base64Encrypted = btoa(encrypted);
+            document.getElementById('encryptedOutput').value = base64Encrypted;
+            document.getElementById('decryptedOutput').value = '';
+        }
+        
+        function decryptDemo() {
+            const encryptedBase64 = document.getElementById('encryptedOutput').value;
+            const key = document.getElementById('encryptionKey').value;
+            
+            if (!encryptedBase64 || !key) {
+                alert('No encrypted data or key provided');
+                return;
+            }
+            
+            try {
+                // Decode from base64
+                const encrypted = atob(encryptedBase64);
+                
+                // Simple XOR "decryption" for demonstration purposes only
+                let decrypted = '';
+                for (let i = 0; i < encrypted.length; i++) {
+                    const keyChar = key.charCodeAt(i % key.length);
+                    decrypted += String.fromCharCode(encrypted.charCodeAt(i) ^ keyChar);
+                }
+                
+                document.getElementById('decryptedOutput').value = decrypted;
+            } catch (e) {
+                alert('Error decrypting data: ' + e.message);
+            }
+        }
+    </script>
+</body>
+</html>
